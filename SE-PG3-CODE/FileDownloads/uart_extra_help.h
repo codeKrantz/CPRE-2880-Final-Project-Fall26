@@ -19,7 +19,7 @@
 extern volatile  char uart_data;  // Your UART interupt code can place read data here
 extern volatile  char flag;       // Your UART interupt can update this flag
                                   // to indicate that it has placed new data
-                                  // in uart_data
+                                  // in uart_data       
 
 
 void uart_init(int baud);
@@ -28,7 +28,7 @@ void uart_sendChar(char data);
 
 char uart_receive(void);
 
-void send_string(const char *data);
+void uart_sendStr(const char *data);
 
 void uart_interrupt_init();
 
